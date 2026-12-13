@@ -50,7 +50,7 @@ mutation AddUser($name: String!) {
   }
 }
 
-## Some issue on todo's that I couldn't figure out, maybe somehow related to the database or I'm just using some wrong words
+## Some issue on todo's that I couldn't figure out, maybe somehow related to the database and how to interact with it or I'm just using some wrong words
 
 # Get all todos
 query GetTodos {
